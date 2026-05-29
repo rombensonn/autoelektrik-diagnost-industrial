@@ -197,12 +197,15 @@ summary {
 .btn-small,
 .btn-accent {
     color: #fff;
-    background: linear-gradient(135deg, var(--graphite), #050505);
+    background: linear-gradient(135deg, #fb923c 0%, #f97316 45%, #ea580c 100%);
+    border-color: rgba(251, 146, 60, 0.55);
+    box-shadow: 0 14px 32px rgba(249, 115, 22, 0.32), inset 0 1px 0 rgba(255,255,255,.28);
 }
 
 .btn-accent:hover,
 .btn-small:hover {
-    background: #1c1c1c;
+    background: linear-gradient(135deg, #fdba74 0%, #f97316 42%, #c2410c 100%);
+    box-shadow: 0 18px 40px rgba(249, 115, 22, 0.42), inset 0 1px 0 rgba(255,255,255,.32);
 }
 
 .btn-outline-light,
@@ -1564,6 +1567,7 @@ body.menu-open .main-nav {
     color: #f6f8fa;
     background: rgba(255,255,255,.08);
     border-color: rgba(255,255,255,.18);
+    box-shadow: none;
 }
 
 .hero .diagnostic-rail {
